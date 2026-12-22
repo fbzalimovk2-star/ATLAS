@@ -1,0 +1,605 @@
+[
+  {
+    "title": "Lost property",
+    "first": "Attendant",
+    "second": "Traveller",
+    "goal": "Find your umbrella at the station.",
+    "alt": "Two folded umbrellas, one yellow and one blue, at the station desk.",
+    "lines": [
+      ["Which umbrella is yours?", "Quel parapluie est à vous ?"],
+      ["The yellow one, please.", "Le jaune, s’il vous plaît."],
+      ["Here you are.", "Voilà."],
+      ["Thank you very much!", "Merci beaucoup !"]
+    ],
+    "words": [
+      [
+        "umbrella",
+        "parapluie",
+        "An object you hold over your head in the rain."
+      ],
+      ["yellow", "jaune", "A colour like the sun."]
+    ],
+    "tiles": ["The", "yellow", "one,", "please."],
+    "questions": [
+      {
+        "prompt": "What colour does the traveller ask for?",
+        "answer": "Yellow",
+        "options": ["Red", "Yellow", "Blue"],
+        "why": "The traveller says “the yellow one”."
+      },
+      {
+        "prompt": "Which gloves are yours? The blue ___.",
+        "answer": "ones",
+        "options": ["one", "it", "ones"],
+        "why": "Use “ones” to replace a plural noun such as gloves."
+      },
+      {
+        "prompt": "What does “one” replace here?",
+        "answer": "Umbrella",
+        "options": ["Umbrella", "Station", "Traveller"],
+        "why": "The colour identifies one of the two umbrellas."
+      }
+    ]
+  },
+  {
+    "title": "Afternoon tea",
+    "first": "Barista",
+    "second": "Customer",
+    "goal": "Order a drink and ask for milk.",
+    "alt": "A barista offers a patterned teacup at a café counter.",
+    "lines": [
+      ["What would you like?", "Que désirez-vous ?"],
+      ["A cup of tea, please.", "Une tasse de thé, s’il vous plaît."],
+      ["With milk or lemon?", "Avec du lait ou du citron ?"],
+      ["With milk, please.", "Avec du lait, s’il vous plaît."]
+    ],
+    "words": [
+      ["tea", "thé", "A hot drink made from leaves."],
+      ["milk", "lait", "A white drink often added to tea."]
+    ],
+    "tiles": ["A", "cup", "of", "tea,", "please."],
+    "questions": [
+      {
+        "prompt": "What goes in the tea?",
+        "answer": "Milk",
+        "options": ["Milk", "Lemon", "Honey"],
+        "why": "The final reply is “With milk, please.”"
+      },
+      {
+        "prompt": "I’d like a cup ___ tea.",
+        "answer": "of",
+        "options": ["from", "of", "at"],
+        "why": "Use “of” between the container and its contents."
+      },
+      {
+        "prompt": "What does the customer order?",
+        "answer": "Tea with milk",
+        "options": ["Coffee with milk", "Tea with lemon", "Tea with milk"],
+        "why": "The customer asks for tea and then chooses milk."
+      }
+    ]
+  },
+  {
+    "title": "The last train",
+    "first": "Passenger",
+    "second": "Clerk",
+    "goal": "Ask about a departure time and platform.",
+    "alt": "A red train waits under a station clock.",
+    "lines": [
+      ["When is the last train?", "À quelle heure est le dernier train ?"],
+      ["It leaves at ten.", "Il part à dix heures."],
+      ["Which platform?", "Quel quai ?"],
+      ["Platform three.", "Le quai trois."]
+    ],
+    "words": [
+      ["train", "train", "A vehicle that runs on rails."],
+      ["platform", "quai", "Where passengers wait beside the tracks."]
+    ],
+    "tiles": ["It", "leaves", "at", "ten."],
+    "questions": [
+      {
+        "prompt": "Which platform is announced?",
+        "answer": "Three",
+        "options": ["Two", "Ten", "Three"],
+        "why": "The clerk says “Platform three.”"
+      },
+      {
+        "prompt": "The train leaves ___ ten.",
+        "answer": "at",
+        "options": ["at", "in", "on"],
+        "why": "Use “at” for a specific time."
+      },
+      {
+        "prompt": "What does ten refer to?",
+        "answer": "Departure time",
+        "options": ["Ticket price", "Departure time", "Platform number"],
+        "why": "“It leaves at ten” tells us when the train departs."
+      }
+    ]
+  },
+  {
+    "title": "Outdoor cinema",
+    "first": "Guest",
+    "second": "Usher",
+    "goal": "Ask about seats at a neighbourhood screening.",
+    "alt": "An audience watches a film under strings of lights.",
+    "lines": [
+      ["Il reste deux places ?", "Are there two seats left?"],
+      ["Oui, au premier rang.", "Yes, in the front row."],
+      ["Le film commence à quelle heure ?", "What time does the film start?"],
+      ["À huit heures.", "At eight o’clock."]
+    ],
+    "words": [
+      ["une place", "a seat", "Somewhere to sit at a screening."],
+      ["le film", "the film", "A story projected onto a screen."]
+    ],
+    "tiles": ["Il", "reste", "deux", "places ?"],
+    "questions": [
+      {
+        "prompt": "How many seats does the guest ask for?",
+        "answer": "Two",
+        "options": ["One", "Two", "Eight"],
+        "why": "Deux means two."
+      },
+      {
+        "prompt": "Il reste deux ___.",
+        "answer": "places",
+        "options": ["place", "placé", "places"],
+        "why": "After deux, use the plural noun places."
+      },
+      {
+        "prompt": "Where are the seats?",
+        "answer": "In the front row",
+        "options": ["In the front row", "In the back row", "On a balcony"],
+        "why": "Au premier rang means in the front row."
+      }
+    ]
+  },
+  {
+    "title": "At the bakery",
+    "first": "Customer",
+    "second": "Baker",
+    "goal": "Buy pastries and ask about the price.",
+    "alt": "A baker with a tray of golden croissants.",
+    "lines": [
+      [
+        "Bonjour, je voudrais deux croissants.",
+        "Hello, I’d like two croissants."
+      ],
+      ["Bien sûr. Et avec ça ?", "Of course. Anything else?"],
+      [
+        "C’est tout, merci. Ça fait combien ?",
+        "That’s all, thanks. How much is it?"
+      ],
+      ["Six dollars.", "Six dollars."]
+    ],
+    "words": [
+      ["un croissant", "a croissant", "A flaky crescent-shaped pastry."],
+      ["merci", "thank you", "A word of gratitude."]
+    ],
+    "tiles": ["Bonjour,", "je", "voudrais", "deux", "croissants."],
+    "questions": [
+      {
+        "prompt": "How much does the order cost?",
+        "answer": "Six dollars",
+        "options": ["Six dollars", "Two dollars", "Ten dollars"],
+        "why": "Six dollars is the baker’s answer."
+      },
+      {
+        "prompt": "Complete the polite request. Je ___ deux croissants.",
+        "answer": "voudrais",
+        "options": ["voudrions", "voudrais", "voudrait"],
+        "why": "With je, use voudrais to say “I would like”."
+      },
+      {
+        "prompt": "What else does the customer buy?",
+        "answer": "Nothing else",
+        "options": ["A loaf of bread", "A coffee", "Nothing else"],
+        "why": "C’est tout means “That’s all”."
+      }
+    ]
+  },
+  {
+    "title": "At the bus stop",
+    "first": "Visitor",
+    "second": "Local",
+    "goal": "Check a destination and a waiting time.",
+    "alt": "A passenger checks a street map by a bus stop.",
+    "lines": [
+      ["Ce bus va au musée ?", "Does this bus go to the museum?"],
+      ["Oui, il va au musée.", "Yes, it goes to the museum."],
+      ["Il arrive quand ?", "When does it arrive?"],
+      ["Dans cinq minutes.", "In five minutes."]
+    ],
+    "words": [
+      [
+        "le bus",
+        "the bus",
+        "A road vehicle with many seats and regular stops."
+      ],
+      ["le musée", "the museum", "A place where you can see an art collection."]
+    ],
+    "tiles": ["Ce", "bus", "va", "au", "musée ?"],
+    "questions": [
+      {
+        "prompt": "How long is the wait?",
+        "answer": "Five minutes",
+        "options": ["Two minutes", "Ten minutes", "Five minutes"],
+        "why": "Cinq minutes means five minutes."
+      },
+      {
+        "prompt": "Le bus va ___ musée.",
+        "answer": "au",
+        "options": ["au", "à la", "aux"],
+        "why": "À and le combine to form au before the masculine singular musée."
+      },
+      {
+        "prompt": "Where does the visitor want to go?",
+        "answer": "The museum",
+        "options": ["The bakery", "The museum", "The cinema"],
+        "why": "The visitor asks if the bus goes to the museum."
+      }
+    ]
+  },
+  {
+    "title": "The flower stall",
+    "first": "Florist",
+    "second": "Customer",
+    "goal": "Choose a quantity and a colour at the market.",
+    "alt": "A flower seller stands beside a bucket of white calla lilies.",
+    "lines": [
+      ["¿Cuántos alcatraces quiere?", "How many calla lilies would you like?"],
+      ["Tres, por favor.", "Three, please."],
+      ["¿De qué color?", "What colour?"],
+      ["Quiero tres alcatraces blancos.", "I want three white calla lilies."]
+    ],
+    "words": [
+      [
+        "un alcatraz",
+        "a calla lily",
+        "A trumpet-shaped flower, using its Mexican name."
+      ],
+      ["blanco", "white", "The colour of fresh snow."]
+    ],
+    "tiles": ["Quiero", "tres", "alcatraces", "blancos."],
+    "questions": [
+      {
+        "prompt": "How many flowers does the customer want?",
+        "answer": "Three",
+        "options": ["Four", "Three", "Two"],
+        "why": "Tres means three."
+      },
+      {
+        "prompt": "Quiero tres alcatraces ___.",
+        "answer": "blancos",
+        "options": ["blanca", "blanco", "blancos"],
+        "why": "The adjective agrees with the masculine plural alcatraces."
+      },
+      {
+        "prompt": "What will the customer take?",
+        "answer": "White calla lilies",
+        "options": ["White calla lilies", "Red roses", "Yellow lilies"],
+        "why": "Alcatraces blancos means white calla lilies here."
+      }
+    ]
+  },
+  {
+    "title": "Lunch on the street",
+    "first": "Vendor",
+    "second": "Customer",
+    "goal": "Order tacos and choose a topping.",
+    "alt": "A street vendor offers tacos with wedges of lime.",
+    "lines": [
+      ["¿Qué le preparo?", "What can I make for you?"],
+      ["Dos tacos, por favor.", "Two tacos, please."],
+      ["¿Con cebolla?", "With onion?"],
+      ["Sin cebolla, gracias.", "No onion, thanks."]
+    ],
+    "words": [
+      ["un taco", "a taco", "A folded tortilla with a filling."],
+      ["la cebolla", "the onion", "A vegetable that can make your eyes water."]
+    ],
+    "tiles": ["Dos", "tacos,", "por", "favor."],
+    "questions": [
+      {
+        "prompt": "Which ingredient does the vendor mention?",
+        "answer": "Onion",
+        "options": ["Onion", "Tomato", "Cheese"],
+        "why": "Cebolla means onion."
+      },
+      {
+        "prompt": "How do you say “without onion”? ___ cebolla.",
+        "answer": "Sin",
+        "options": ["De", "Sin", "Con"],
+        "why": "Sin means without. Con means with."
+      },
+      {
+        "prompt": "What should the vendor prepare?",
+        "answer": "Two tacos without onion",
+        "options": [
+          "One taco with onion",
+          "Two tacos with onion",
+          "Two tacos without onion"
+        ],
+        "why": "Dos tacos gives the number and sin cebolla removes the onion."
+      }
+    ]
+  },
+  {
+    "title": "Ripe mangoes",
+    "first": "Shopper",
+    "second": "Vendor",
+    "goal": "Ask the price of fruit by the kilo.",
+    "alt": "Wooden crates filled with ripe mangoes.",
+    "lines": [
+      ["¿Cuánto cuesta el kilo de mangos?", "How much is a kilo of mangoes?"],
+      ["Treinta pesos.", "Thirty pesos."],
+      ["Quiero un kilo, por favor.", "I want one kilo, please."],
+      ["Aquí tiene.", "Here you are."]
+    ],
+    "words": [
+      ["un mango", "a mango", "A sweet tropical fruit with a large stone."],
+      ["un kilo", "a kilogram", "A unit equal to a thousand grams."]
+    ],
+    "tiles": ["Quiero", "un", "kilo,", "por", "favor."],
+    "questions": [
+      {
+        "prompt": "What is the price per kilo?",
+        "answer": "Thirty pesos",
+        "options": ["Thirteen pesos", "Twenty pesos", "Thirty pesos"],
+        "why": "Treinta means thirty."
+      },
+      {
+        "prompt": "¿Cuánto ___ el kilo?",
+        "answer": "cuesta",
+        "options": ["cuesta", "cuestan", "cuesto"],
+        "why": "The subject el kilo is singular, so use cuesta."
+      },
+      {
+        "prompt": "How much fruit does the shopper buy?",
+        "answer": "One kilogram",
+        "options": ["Three kilograms", "One kilogram", "Two kilograms"],
+        "why": "Un kilo means one kilogram."
+      }
+    ]
+  },
+  {
+    "title": "Bicycle repair",
+    "first": "Mechanic",
+    "second": "Cyclist",
+    "goal": "Describe a problem and arrange a repair.",
+    "alt": "A mechanic adjusts a yellow bicycle wheel.",
+    "lines": [
+      ["Was ist kaputt?", "What is broken?"],
+      ["Der Reifen ist platt.", "The tyre is flat."],
+      ["Brauchen Sie das Fahrrad heute?", "Do you need the bicycle today?"],
+      ["Ja, bitte.", "Yes, please."]
+    ],
+    "words": [
+      ["das Fahrrad", "the bicycle", "A two-wheeled vehicle with pedals."],
+      ["der Reifen", "the tyre", "The rubber part around a wheel."]
+    ],
+    "tiles": ["Der", "Reifen", "ist", "platt."],
+    "questions": [
+      {
+        "prompt": "What is flat?",
+        "answer": "The tyre",
+        "options": ["The road", "The tyre", "The seat"],
+        "why": "Der Reifen ist platt means the tyre is flat."
+      },
+      {
+        "prompt": "___ Reifen ist platt.",
+        "answer": "Der",
+        "options": ["Die", "Das", "Der"],
+        "why": "Reifen is masculine. The singular subject takes der."
+      },
+      {
+        "prompt": "When does the cyclist need the bike?",
+        "answer": "Today",
+        "options": ["Today", "Tomorrow", "Next week"],
+        "why": "The cyclist answers yes to the question with heute."
+      }
+    ]
+  },
+  {
+    "title": "Coffee with friends",
+    "first": "Friend",
+    "second": "Guest",
+    "goal": "Say what you drink and choose milk or sugar.",
+    "alt": "Two friends talk over coffee at an outdoor table.",
+    "lines": [
+      ["Was trinkst du?", "What are you drinking?"],
+      ["Ich trinke Kaffee.", "I’m drinking coffee."],
+      ["Mit Milch oder Zucker?", "With milk or sugar?"],
+      ["Nur mit Milch, bitte.", "Just with milk, please."]
+    ],
+    "words": [
+      ["der Kaffee", "the coffee", "A hot drink made with roasted beans."],
+      ["die Milch", "the milk", "A white drink often added to coffee."]
+    ],
+    "tiles": ["Ich", "trinke", "Kaffee."],
+    "questions": [
+      {
+        "prompt": "What does the guest add?",
+        "answer": "Milk only",
+        "options": ["Milk only", "Sugar only", "Both"],
+        "why": "Nur mit Milch means only with milk."
+      },
+      {
+        "prompt": "Ich ___ Kaffee.",
+        "answer": "trinke",
+        "options": ["trinken", "trinke", "trinkst"],
+        "why": "In the present tense, trinken takes the ending -e with ich."
+      },
+      {
+        "prompt": "Which drink does the guest choose?",
+        "answer": "Coffee",
+        "options": ["Tea", "Water", "Coffee"],
+        "why": "Ich trinke Kaffee names the drink."
+      }
+    ]
+  },
+  {
+    "title": "The yellow tram",
+    "first": "Visitor",
+    "second": "Local",
+    "goal": "Find the right tram and count stops.",
+    "alt": "A yellow tram on a tree-lined Berlin street.",
+    "lines": [
+      [
+        "Fährt die Straßenbahn zum Bahnhof?",
+        "Does the tram go to the station?"
+      ],
+      ["Ja, sie fährt zum Bahnhof.", "Yes, it goes to the station."],
+      ["Wie viele Haltestellen sind es?", "How many stops is it?"],
+      ["Noch drei Haltestellen.", "Three more stops."]
+    ],
+    "words": [
+      ["die Straßenbahn", "the tram", "An electric vehicle on street rails."],
+      [
+        "der Bahnhof",
+        "the railway station",
+        "The place where you catch a train."
+      ]
+    ],
+    "tiles": ["Noch", "drei", "Haltestellen."],
+    "questions": [
+      {
+        "prompt": "How many more stops are there?",
+        "answer": "Three",
+        "options": ["Two", "Five", "Three"],
+        "why": "Drei means three."
+      },
+      {
+        "prompt": "Die Straßenbahn fährt ___ Bahnhof.",
+        "answer": "zum",
+        "options": ["zum", "zur", "zu den"],
+        "why": "Zu and dem combine to form zum before the masculine singular Bahnhof."
+      },
+      {
+        "prompt": "What is the destination?",
+        "answer": "The station",
+        "options": ["The school", "The station", "The garden"],
+        "why": "Zum Bahnhof means to the railway station."
+      }
+    ]
+  },
+  {
+    "title": "The bookshop",
+    "first": "Reader",
+    "second": "Bookseller",
+    "goal": "Ask what a book costs and make a purchase.",
+    "alt": "A bookseller offers a purple book beneath a glowing lamp.",
+    "lines": [
+      ["この本はいくらですか。", "How much is this book?"],
+      ["五百円です。", "It’s five hundred yen."],
+      ["この本をください。", "I’ll take this book, please."],
+      ["ありがとうございます。", "Thank you very much."]
+    ],
+    "words": [
+      ["本", "book", "An object with bound pages to read."],
+      [
+        "五百円",
+        "five hundred yen",
+        "An amount of Japanese currency equal to five lots of one hundred yen."
+      ]
+    ],
+    "tiles": ["この", "本", "を", "ください。"],
+    "questions": [
+      {
+        "prompt": "How much is the book?",
+        "answer": "500 yen",
+        "options": ["50 yen", "500 yen", "100 yen"],
+        "why": "五百円 (ごひゃくえん) means five hundred yen."
+      },
+      {
+        "prompt": "この本___ください。",
+        "answer": "を",
+        "options": ["で", "に", "を"],
+        "why": "を marks the thing being requested with ください."
+      },
+      {
+        "prompt": "What does the reader decide to buy?",
+        "answer": "The book",
+        "options": ["The book", "A lamp", "A pen"],
+        "why": "この本 means this book."
+      }
+    ]
+  },
+  {
+    "title": "The ramen counter",
+    "first": "Server",
+    "second": "Diner",
+    "goal": "Order a bowl of noodles with a topping.",
+    "alt": "A bowl of ramen with an egg and chopsticks.",
+    "lines": [
+      ["ご注文は？", "What would you like to order?"],
+      ["ラーメンを一つください。", "One bowl of ramen, please."],
+      ["卵はつけますか。", "Would you like an egg with that?"],
+      ["はい、お願いします。", "Yes, please."]
+    ],
+    "words": [
+      ["ラーメン", "ramen", "A Japanese noodle soup."],
+      ["卵", "egg", "A common topping with a yolk."]
+    ],
+    "tiles": ["ラーメン", "を", "一つ", "ください。"],
+    "questions": [
+      {
+        "prompt": "How many bowls does the diner order?",
+        "answer": "One",
+        "options": ["One", "Two", "Three"],
+        "why": "一つ (ひとつ) means one item."
+      },
+      {
+        "prompt": "ラーメン___一つください。",
+        "answer": "を",
+        "options": ["と", "を", "に"],
+        "why": "を marks ramen as the object of the request."
+      },
+      {
+        "prompt": "What does the diner add?",
+        "answer": "An egg",
+        "options": ["Extra noodles", "Tea", "An egg"],
+        "why": "The server offers 卵 and the diner agrees."
+      }
+    ]
+  },
+  {
+    "title": "Posting a letter",
+    "first": "Visitor",
+    "second": "Local",
+    "goal": "Ask where to post a letter.",
+    "alt": "A woman posts a letter in a red postbox.",
+    "lines": [
+      ["ポストはどこですか。", "Where is the postbox?"],
+      ["駅の前です。", "It’s in front of the station."],
+      ["この手紙を出したいです。", "I want to send this letter."],
+      ["あの赤いポストですよ。", "It’s that red postbox over there."]
+    ],
+    "words": [
+      ["手紙", "letter", "A written message sent in an envelope."],
+      ["駅", "station", "The place where you catch a train."]
+    ],
+    "tiles": ["この", "手紙", "を", "出したい", "です。"],
+    "questions": [
+      {
+        "prompt": "What colour is the postbox?",
+        "answer": "Red",
+        "options": ["Blue", "Black", "Red"],
+        "why": "赤い (あかい) means red."
+      },
+      {
+        "prompt": "駅___前です。",
+        "answer": "の",
+        "options": ["の", "を", "と"],
+        "why": "の connects 駅 with the position 前 to say “in front of the station”."
+      },
+      {
+        "prompt": "What does the visitor want to do?",
+        "answer": "Send a letter",
+        "options": ["Find a book", "Send a letter", "Buy a ticket"],
+        "why": "手紙を出したい means “I want to send a letter”."
+      }
+    ]
+  }
+]
